@@ -1,0 +1,20 @@
+{
+  "pmbok": {
+    "version": "7th Edition",
+    "publisher": "Project Management Institute",
+    "year": 2021,
+    "description": "A guide to the project management body of knowledge"
+  },
+  "prince2": {
+    "version": "2023",
+    "publisher": "Axelos",
+    "year": 2023,
+    "description": "Projects in controlled environments methodology"
+  },
+  "iso": {
+    "version": "21500:2021, 21502:2020",
+    "publisher": "International Organization for Standardization",
+    "year": 2021,
+    "description": "Guidance on project management"
+  }
+}
